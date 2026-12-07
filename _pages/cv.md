@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<a class="btn btn--primary" href="{{ '/files/CV_wjlu.pdf' | relative_url }}" download>Download CV (PDF)</a>
+
 Education
 ======
 - **PhD in Astronomy**, National Astronomical Observatories of Chinese Academy of Sciences, Beijing, China, 2023 - Present
@@ -32,10 +34,7 @@ Talks
   
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
+
 Service and leadership
 ======
-* Currently signed in to 43 different slack teams
+- **Salon for Competence & Orientation in PhD Empowerment (SCOPE)** — Founded the series at the National Astronomical Observatories of the Chinese Academy of Sciences (NAOC) in August 2022 and hosted 10 sessions. Organized by the NAOC Graduate Student Union, these roundtables bring students and astronomers at different career stages together for informal conversations about astronomy and career paths in the field.
