@@ -12,6 +12,8 @@ This Jekyll site is served at **https://isaacvibe.github.io/wjlu/** using GitHub
 
 ## Preview and publish
 
+GitHub Pages is configured to **Deploy from a branch** (`master`, `/`). Its built-in `pages build and deployment` workflow builds and publishes this site. Do not enable a second Pages deploy workflow alongside it.
+
 Run `bundle install` and `bundle exec jekyll serve` from the repository root; open `http://localhost:4000/wjlu/`. Edit source files, not `_site/`.
 
 Keep `url` set to the domain **without** `/wjlu` and `baseurl` set to `/wjlu`. Use Liquid’s `relative_url` filter or the existing `base_path` include for internal links. Do not hard-code a second project prefix.
