@@ -10,7 +10,7 @@ I am a PhD student in the Interstellar Medium and Star formation Group of Nation
 My research interests include Time-domain Astronomy, Fast Radio Bursts, and pulsars. 
 I am also interested in the use of machine learning and data science to improve our understanding of the universe.
 
-<div style="font-family: Economica; font-size:4em;color:#92A8D1; text-align:center;">Dreaming to become a multi-wavelength multi-objective stratgetic astronomer:stars:</div>
+<div style="font-family: Economica; font-size:4em;color:#92A8D1; text-align:center;">Dreaming to become a multi-wavelength multi-objective strategic astronomer:stars:</div>
 
 Education
 ------
@@ -25,8 +25,9 @@ Research Experience
 - <span style="font-family: Economica; font-size:2em;color:#EC1B26">Probing the Local Environments of Fast Radio Bursts</span>
   <div style="text-align: center;"><em>"A continuous work after the depolarization study"</em> </div><br>
   - Collaborators: **Dongzi Li**, **Fa-yin Wang**, Robert Main<br>
-**Abstract**: Conjugate investigation on several repeating FRBs about their depolarization, temporal evolution, and Rotation Measure evolution.<br>
-**Conclusion**: _Parsec-scale_ distance between the foreground plasma screen and the FRB source has been revealed, implying that some of the FRBs are consistent with the supernovae explosion scenario while others favor compact interactions in the binary systems.<br>
+**Abstract**: We combine pulse broadening, frequency-dependent depolarization, and changes in Faraday rotation to estimate how far the magnetized plasma lies from a repeating FRB source.<br>
+**Conclusion**: The estimates tentatively favor supernova-remnant scales for three repeaters; binary-scale environments remain possible for two others. Sparse sampling and large uncertainties limit how sharply we can distinguish the models.<br>
+  - Preprint: <span style="font-family: Economica; font-size:1em;color:#92A8D1">[Lu et al. 2026 (arXiv:2607.05289)](https://arxiv.org/abs/2607.05289)</span>
 - <span style="font-family: Economica; font-size:2em;color:#EDAB1F">Temporal Evolution of Depolarization and Magnetic Field of Fast Radio Burst 20201124A</span><br>
   <div style="text-align: center;"><em>"Bachelor Thesis"</em> </div><br>
   - Supervisor: **Prof. Fa-yin Wang**
@@ -57,6 +58,3 @@ About Me
 - I am also a fan of food and music. Not being able to cook makes me a foodie who explores domestic and exotic cuisines. :drooling_face: <br>
 - I am also deeply engaged in stand-up comedy shows, being participated in podcast and live performance for dozens of times. <br>
 - Now I am a huge fan of Formula 1 (F1), especially for the high-tech equipments!
-
-{% include deepseek-chat.html %}
-
