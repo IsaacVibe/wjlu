@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<a class="btn btn--primary" href="{{ '/files/CV_wjlu.pdf' | relative_url }}" download>Download CV (PDF)</a>
+<a class="btn btn--primary" href="../files/CV_wjlu.pdf" download>Download CV (PDF)</a>
 
 Education
 ======
